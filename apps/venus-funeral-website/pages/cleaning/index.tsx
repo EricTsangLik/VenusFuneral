@@ -260,6 +260,32 @@ const CleaningPage = () => {
                   />
                 </ImageBox>
               </ComparisonWrapper>
+              <ComparisonWrapper>
+                <ImageBox>
+                  <ImageLabel component="h4" fontSize="h6">
+                    清潔前 Before
+                  </ImageLabel>
+                  <ComparisonVideo
+                    src="/cleaning-before3.mp4"
+                    controls
+                    muted
+                    loop
+                    playsInline
+                  />
+                </ImageBox>
+                <ImageBox>
+                  <ImageLabel component="h4" fontSize="h6">
+                    清潔後 After
+                  </ImageLabel>
+                  <ComparisonVideo
+                    src="/cleaning-after3.mp4"
+                    controls
+                    muted
+                    loop
+                    playsInline
+                  />
+                </ImageBox>
+              </ComparisonWrapper>
             </ComparisonsStack>
             <BeforeAfterNote component="p" fontSize="body2">
               * 以上為實際清潔案例，效果因應個別情況而有所不同
@@ -940,6 +966,15 @@ const ImageLabel = styled(Text)`
 `;
 
 const ComparisonImage = styled.img`
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+  aspect-ratio: 4/3;
+`;
+
+const ComparisonVideo = styled.video`
   width: 100%;
   height: auto;
   border-radius: 12px;
