@@ -94,4 +94,10 @@ sellPoints:
   - header: AI先人道別影片
     content: 金星的「AI 先人道別」服務結合了尖端的人工智能技術，為家屬提供一個跨越生死的獨特追思與療癒體驗。透過整合先人生前的照片、影片與聲音片段，我們能夠重塑出栩栩如生的數碼化身，高度還原他們的容貌、表情與專屬語氣。
     image: https://images.unsplash.com/photo-1760915383853-57e5ebfd1c7e?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+  - header: 遺照修復/調整服務
+    content: 金星提供專業遺照修復及調整服務，協助家屬將珍貴舊照修復至適合喪禮使用的質素。無論是破損、褪色、模糊或光線不足的照片，我們均可進行修整、調色及尺寸調整，讓遺照莊重清晰地呈現於靈堂，妥善紀念先人。
+    image: https://images.unsplash.com/photo-1683523946422-64283e8af4d5?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
+  - header: 24週以下流產胎兒
+    content: 金星以溫柔與尊重的態度，為24週以下流產胎兒提供適切的善後及殯儀安排。我們理解家屬在此時的傷痛與需要，協助處理相關程序、儀式及後續安排，讓家屬在專業支援下，以莊重方式送別小生命。
+    image: https://images.unsplash.com/photo-1608039649006-df579ad70c64?q=80&w=685&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
 ---
