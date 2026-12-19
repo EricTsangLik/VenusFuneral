@@ -19,6 +19,9 @@ async function generateSitemap() {
     '/columbarium',
     '/about',
     '/cleaning',
+    '/preplanning',
+    '/quote',
+    '/bio-book',
     '/services',
     '/media',
   ];

@@ -10,6 +10,7 @@ import {
 import { attributes } from '../../../content/serviceOverviews.md'
 import TestimonySlides from '../components/TestimonySlides'
 import SellingPointsSection from '../components/SellingPointsSection'
+import { FunctionSection } from '../components/preplanning'
 
 const { banner } = attributes
 
@@ -105,6 +106,9 @@ export function Index({ reports = [] }: any) {
         </Banner>
       </Container>
       <SellingPointsSection />
+      <Container>
+        <FunctionSection />
+      </Container>
       <TestimonySlides />
       <MediaReportCarousel reports={reports} />
     </PageLayout>

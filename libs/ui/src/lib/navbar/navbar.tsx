@@ -33,18 +33,63 @@ const LinksWrapper = styled.div`
   display: none;
   align-items: center;
   justify-content: flex-end;
-  gap: 24px;
+  flex-wrap: nowrap;
+  gap: 10px;
+  flex: 1;
+  margin: 0 16px;
 
   ${({ theme }) => theme.breakPoints.tablet} {
     display: flex;
+  }
+
+  ${({ theme }) => theme.breakPoints.desktop} {
+    gap: 18px;
+  }
+`;
+
+const RightCluster = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+`;
+
+const QuoteCta = styled.a<{ active?: boolean }>`
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 14px;
+  background: ${({ theme, active }) => (active ? theme.colors.gold : theme.colors.default)};
+  color: #f4eee4;
+  border: 1px solid ${({ theme }) => theme.colors.gold};
+  letter-spacing: 0.16em;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  transition: 200ms ease;
+
+  ${({ theme }) => theme.breakPoints.desktop} {
+    height: 44px;
+    padding: 0 20px;
+    font-size: 0.8125rem;
+  }
+
+  &:hover {
+    background: ${({ theme }) => theme.colors.gold};
+    color: #fff;
   }
 `;
 
 const StyledLink = styled.a<{ active?: boolean }>`
   color: ${({ theme, active }) => active ? theme.colors.gold : theme.colors.default};
-  font-size: ${({ theme }) => theme.fontSize.body1};
+  font-size: 0.8125rem;
+  white-space: nowrap;
   position: relative;
   transition: 200ms ease;
+
+  ${({ theme }) => theme.breakPoints.desktop} {
+    font-size: ${({ theme }) => theme.fontSize.body2};
+  }
 
   &:after {
     position: absolute;
@@ -75,6 +120,8 @@ const StyledLink = styled.a<{ active?: boolean }>`
 export const navItems = [
   { label: '關於我們', href: '/about' },
   { label: '服務概覽', href: '/services' },
+  { label: '生前規劃', href: '/preplanning' },
+  { label: '生平冊', href: '/bio-book' },
   { label: '兇宅/遺宅清潔', href: '/cleaning' },
   { label: '骨灰罈位買賣', href: '/columbarium' },
   { label: '服務流程', href: '/processes' },
@@ -124,7 +171,14 @@ export function Navbar(props: NavbarProps) {
               </Link>
             ))}
         </LinksWrapper>
-        <MobileMenu />
+        <RightCluster>
+          <Link href="/quote" passHref>
+            <QuoteCta active={router.pathname === '/quote'} aria-label="殯葬報價">
+              殯葬報價
+            </QuoteCta>
+          </Link>
+          <MobileMenu />
+        </RightCluster>
       </StyledContainer>
     </StyledNavbar>
   );

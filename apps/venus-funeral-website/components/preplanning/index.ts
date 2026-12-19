@@ -1,0 +1,6 @@
+export { default as HeroSection } from './HeroSection'
+export { default as AboutSection } from './AboutSection'
+export { default as FacingSection } from './FacingSection'
+export { default as FunctionSection } from './FunctionSection'
+export { default as QuoteCalculator } from './quote'
+export { default as BioBook } from './bio-book'

@@ -47,6 +47,15 @@ const StyledLink = styled.a`
   padding: 16px 0;
 `
 
+const QuoteLink = styled.a`
+  color: ${({ theme }) => theme.colors.default};
+  background: ${({ theme }) => theme.colors.khaki};
+  text-align: center;
+  padding: 16px 0;
+  letter-spacing: 0.16em;
+  font-weight: 600;
+`
+
 export function MobileMenu(props: MobileMenuProps) {
   const [open, setOpen] = useState(false)
 
@@ -71,6 +80,9 @@ export function MobileMenu(props: MobileMenuProps) {
         }
       </MenuButton>
       <Menu open={open}>
+        <Link href="/quote" passHref>
+          <QuoteLink onClick={clickMenuItemHandler}>殯葬報價</QuoteLink>
+        </Link>
         {
           navItems &&
           navItems.map(({ label, href }) => (

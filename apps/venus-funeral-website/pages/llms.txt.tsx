@@ -79,6 +79,9 @@ function generateLlmsTxt(blogs: KnowledgeBlog[]): string {
 
 ## Related Services
 
+- [殯葬報價](${BASE_URL}/quote) : 按儀式、殯儀館及靈堂規模試算初步參考總額
+- [生平冊](${BASE_URL}/bio-book) : 以數句要點編成可供家人細讀的一生記事
+- [生前規劃](${BASE_URL}/preplanning) : 身後事預先安排，通往報價試算與生平冊
 - [骨灰罈位買賣](${BASE_URL}/columbarium) : 私人骨灰龕代理與安置諮詢
 - [兇宅/遺宅清潔](${BASE_URL}/cleaning) : 兇宅、遺宅清理與善後清潔
 - [帛事花牌](${BASE_URL}/flowers) : 殯儀花牌與帛事花卉安排

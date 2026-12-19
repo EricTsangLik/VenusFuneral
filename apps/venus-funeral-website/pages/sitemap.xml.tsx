@@ -50,6 +50,21 @@ function generateSiteMap(blogs: any[], services: any[], media: string[]) {
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>${BASE_URL}/preplanning</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>${BASE_URL}/quote</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>${BASE_URL}/bio-book</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>${BASE_URL}/services</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
